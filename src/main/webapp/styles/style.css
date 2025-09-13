@@ -1,0 +1,73 @@
+/* Reset nhỏ */
+*{box-sizing:border-box}
+:root{
+  --bg:#0f1115; --card:#161a22; --text:#e7e7e7; --muted:#9aa4b2; --accent:#1db954; --line:#283142;
+}
+
+html,body{height:100%}
+body{
+  margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background:linear-gradient(180deg,#0b0d12 0%, #0f1115 100%);
+  color:var(--text);
+}
+
+/* Header */
+header{padding:24px 16px; text-align:center; background:transparent}
+h1{
+  margin:0 0 8px; font-size:36px; letter-spacing:.3px; 
+  text-shadow:0 4px 20px rgba(0,0,0,.45);
+}
+
+/* Album title trên download.jsp */
+h2, .subtitle{color:var(--muted); font-weight:500; text-align:center; margin:0 0 24px}
+
+/* Bảng bài hát */
+table{
+  width: min(820px, 92vw);
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: var(--card);
+  border:1px solid var(--line);
+  box-shadow: 0 16px 40px rgba(0,0,0,.35);
+  border-radius: 14px; overflow:hidden;
+}
+th, td{ padding:14px 16px; text-align:left }
+th{
+  background: rgba(255,255,255,.02);
+  color:#cbd5e1; font-weight:600; font-size:15px; letter-spacing:.3px;
+  border-bottom:1px solid var(--line);
+}
+tr:not(:last-child) td{ border-bottom:1px solid var(--line) }
+tr:hover td{ background: rgba(255,255,255,.03) }
+
+/* Link MP3 */
+a{ color:var(--accent); text-decoration:none; font-weight:700 }
+a:hover{ filter:brightness(1.1) }
+
+/* Form đăng ký */
+.register-form{
+  width:min(420px,92vw); margin:24px auto; background:var(--card);
+  padding:22px; border:1px solid var(--line); border-radius:14px;
+  box-shadow:0 12px 32px rgba(0,0,0,.35);
+}
+.register-form label{display:block; color:#cbd5e1; margin:6px 0 4px}
+.register-form input[type="text"],
+.register-form input[type="email"]{
+  width:100%; padding:10px 12px; border-radius:10px;
+  border:1px solid var(--line); background:#0f1320; color:var(--text);
+  outline:none;
+}
+.register-form input[type="text"]:focus,
+.register-form input[type="email"]:focus{
+  border-color:#334155; box-shadow:0 0 0 3px rgba(29,185,84,.15);
+}
+.btn{
+  margin-top:10px; width:100%; padding:12px 14px; border:0; border-radius:12px;
+  background:var(--accent); color:#06210e; font-weight:800; cursor:pointer;
+}
+.btn:hover{ filter:brightness(1.05)}
+/* Danh sách album ở index.jsp */
+ul{ list-style:none; padding:0; width:min(820px,92vw); margin:0 auto }
+ul li{ background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:16px; margin:10px 0; display:flex; justify-content:space-between; align-items:center}
+ul li a{ font-size:18px }
